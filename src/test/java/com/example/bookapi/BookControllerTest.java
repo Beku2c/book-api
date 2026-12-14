@@ -21,7 +21,8 @@ class BookControllerTest {
     @Test
     void listsBooks() throws Exception {
         mvc.perform(get("/api/books")).andExpect(status().isOk())
-           .andExpect(jsonPath("$[0].title").value("Clean Code"));
+           .andExpect(jsonPath("$[0].title").value("Clean Code"))
+org.junit.jupiter.api.Assertions.fail("Intentional CI failure");
     }
 
     @Test
